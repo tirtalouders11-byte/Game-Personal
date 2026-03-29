@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Aircraft Battle - Web Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="480" height="600"></canvas>
+        
+        <!-- Menu Screen -->
+        <div id="menuScreen" class="screen active">
+            <div class="menu-content">
+                <h1>AIRCRAFT BATTLE</h1>
+                <div class="menu-controls">
+                    <p>Press [ENTER] To Begin</p>
+                    <p>[W] ↑  [S] ↓  [A] ←  [D] →</p>
+                    <p>[SPACE] Fire</p>
+                </div>
+                <div class="instructions">
+                    <h3>How to Play:</h3>
+                    <ul>
+                        <li>Destroy enemies to earn points</li>
+                        <li>Collect power-ups for better weapons</li>
+                        <li>Shield power-up restores health</li>
+                        <li>Gun power-up upgrades your weapon (max level 3)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="screen">
+            <div class="menu-content">
+                <h1>GAME OVER</h1>
+                <div class="final-score">
+                    <p>Your Score: <span id="finalScore">0</span></p>
+                </div>
+                <p class="restart-text">Press [ENTER] to Restart</p>
+            </div>
+        </div>
+
+        <!-- Countdown Screen -->
+        <div id="countdownScreen" class="screen">
+            <div class="countdown-content">
+                <h1 id="countdownText">GET READY!</h1>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
